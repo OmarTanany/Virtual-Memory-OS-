@@ -62,7 +62,7 @@ You need a C++ compiler, such as:
 2. Navigate to the project directory:
 
    ```bash
-   cd YOUR-REPOSITORY
+   cd Virtual-Memory-OS-
    ```
 
 3. Compile the source code:
